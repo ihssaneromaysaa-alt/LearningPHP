@@ -1,2 +1,4 @@
 {"titulo":"El círculo de los días","autor":"Ken Follett","genero":"novela","anio":2025,"paginas":800,"portada":"follett.jpg"}
 {"titulo":"The Secret of Secrets","autor":"Dan Brown","genero":"novela","anio":2025,"paginas":700,"portada":"brown.jpg"}
+{"titulo":"titulo","autor":"autor","genero":"novela","anio":200,"paginas":300,"portada":"portada_6b0940c6ebf875.80129427.jpg"}
+{"titulo":"mateo23","autor":"ifjerfj","genero":"ciencia ficción","anio":2000,"paginas":200,"portada":"portada_6b09419d649020.03271918.jpg"}

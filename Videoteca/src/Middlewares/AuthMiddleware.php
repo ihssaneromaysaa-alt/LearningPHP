@@ -9,6 +9,8 @@ final class AuthMiddleware
 {
     /** Envuelve una acción con el middleware (ya hecha).
      *  Equivale a ->middleware('auth') de Laravel. */
+    // AuthMiddleware se encarga de proteger las urls blancas 
+    // de invitados (usuarios no registrados)
     public static function proteger(array $accion): callable
     {
         return function (...$params) use ($accion) {
@@ -25,6 +27,7 @@ final class AuthMiddleware
         //       - redirect('login')  (ya incluye exit)
         if (!Session::has('user_id')) {
             // (en Etapa 5 añadiremos el flash aquí)
+            // redirige a login si no está iniciado sesión con el error
             Session::setFlash('error', 'Debes iniciar sesión para ver esta página');
             redirect('login');
         }
