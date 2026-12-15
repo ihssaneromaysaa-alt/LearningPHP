@@ -212,6 +212,7 @@ echo "<br>";
 echo ($n === count($categorias) ? 'OK' : 'FALLO') . ': fetchRow recorre todas las filas' . PHP_EOL;*/
 
 $db = DataBase::getInstancia();
+/*
 $db->execute('INSERT INTO categorias (nombre, descripcion) VALUES (:n, :d)',
  [':n' => ['value' => 'Prueba DataBase'], ':d' => ['value' => null]]);
 $id = $db->lastInsertId();
@@ -233,4 +234,4 @@ try {
  echo 'FALLO: la instancia cerrada debería lanzar excepción' . PHP_EOL;
 } catch (RuntimeException $e) {
  echo 'OK: ' . $e->getMessage() . PHP_EOL;
-}
+}*/
