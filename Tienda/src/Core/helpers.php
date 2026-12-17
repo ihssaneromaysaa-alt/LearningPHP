@@ -19,3 +19,8 @@ function redirect(string $ruta): never
     header('Location: ' . url($ruta));
     exit;
 }
+
+function env(string $clave, mixed $porDefecto = null): mixed
+{
+    return $_ENV[$clave] ?? $porDefecto;
+}

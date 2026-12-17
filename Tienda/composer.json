@@ -1,0 +1,29 @@
+{
+    "name": "ihssane/tienda",
+    "description": "ejemplo mvc y repositorios",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Ihssane\\Tienda\\": "src/",
+            "Core\\": "src/Core/",
+            "Controllers\\": "src/Controllers/",
+            "Exceptions\\": "src/Exceptions/",
+            "Models\\": "src/Models/",
+            "Repositories\\": "src/Repositories/",
+            "Requests\\": "src/Requests/",
+            "Services\\": "src/Services/"
+        },
+        "files": [
+            "src/Core/helpers.php"
+        ]
+    }, "authors": [
+        {
+            "name": "roma",
+            "email": "ihssaneromaysaa@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "vlucas/phpdotenv": "^5.8"
+    }
+}

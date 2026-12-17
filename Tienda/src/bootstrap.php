@@ -5,13 +5,17 @@ declare(strict_types=1);
 // Ruta absoluta a la raíz del proyecto.
 define('BASE_PATH', dirname(__DIR__));
 
-require BASE_PATH . '/autoloader.php';
+require BASE_PATH . '/vendor/autoload.php';
 require BASE_PATH . '/config/config.php';
-require BASE_PATH . '/config/database.php';
 require BASE_PATH . '/config/routes.php';
-require_once BASE_PATH . '/src/Core/helpers.php';
 
 use Core\Router;
+use Dotenv\Dotenv;
+
+$dotenv = Dotenv::createImmutable(BASE_PATH);
+$dotenv->safeLoad();
+$dotenv->required(['DB_HOST', 'DB_DATABASE', 'DB_USER', 'DB_PASSWORD']);
+
 
 // atrapa cualquier error que nadie haya controlado
 set_exception_handler(function (Throwable $e): void {
