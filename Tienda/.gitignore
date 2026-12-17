@@ -1,1 +1,15 @@
-./config/database.php
+# Dependencias
+/vendor/
+
+# Variables de entorno (credenciales)
+.env
+.env.local
+.env.*.local
+
+# Config con datos sensibles (si no usas .env todavía)
+/config/database.php
+
+# Otros
+/var/
+*.log
+.DS_Store
